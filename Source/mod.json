@@ -1,0 +1,23 @@
+{
+  "Name": "Ballast",
+  "Author": "koda70",
+  "Description": "Automatic performance mod for People Playground (1.27 & 1.28). Enables adaptive multithreaded 2D physics under load, deep-freezes resting dead ragdolls (physics + idle scripts) with instant wakeup, optimizes living crowds, large contraptions, wires, blood splat checks, and sliding audio, and keeps physics stability safe (>=16/14 solver floor). Press F8 for the zero-GC stats HUD or F9 for live A/B comparison.",
+  "ModVersion": "2.5.0",
+  "GameVersion": "1.27+",
+  "ThumbnailPath": "thumbnail.png",
+  "EntryPoint": "Ballast.BallastMod",
+  "Tags": [
+    "Utility",
+    "Optimization",
+    "Performance",
+    "Quality of Life"
+  ],
+  "Scripts": [
+    "BallastMod.cs",
+    "BallastGovernor.cs"
+  ],
+  "Active": true,
+  "UGCIdentity": null,
+  "CreatorUGCIdentity": null,
+  "AssemblyName": null
+}
