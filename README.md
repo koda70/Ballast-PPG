@@ -6,7 +6,7 @@
 
 Automatic performance and FPS optimization mod for **People Playground 1.27 and 1.28** (`BepInEx 5`, `RE_PPG`, and `deSwitcher`).
 
-Boosts FPS and reduces lag and stutters with no setup, no visual downgrades, and no slow-motion tricks. While your framerate is fine, Ballast stays quiet in the background. Once a heavy scene starts dropping frames, it steps in automatically and restores vanilla behavior when things calm down.
+Boosts FPS and reduces lag and stutters with adaptive multithreaded Physics2D, no setup, no visual downgrades, and no slow-motion tricks. While your framerate is fine, Ballast stays quiet in the background. Once a heavy scene starts dropping frames, it steps in automatically and restores vanilla behavior when things calm down.
 
 ## Downloads
 
@@ -42,7 +42,7 @@ PPG 1.28 removed the built-in C# mod compiler, so download **ONE** archive from 
 
 1. **PPG 1.28 + BepInEx 5 or RE_PPG** (recommended, full Harmony optimizations; requires [BepInEx 5 x64](https://github.com/BepInEx/BepInEx/releases) or [RE_PPG](https://github.com/AlibardaWasTaken/RE_PPG/releases)):
    Download `Ballast_2.6_BepInEx5.zip`, extract the `BepInEx` folder into your game root folder, and overwrite if updating (`Ballast.BepInEx.dll` goes into `BepInEx/plugins`). It loads automatically and will not appear in the Mods menu. Load any map and press `F8` to verify.
-2. **PPG 1.27, or PPG 1.28 with `deSwitcher` / `RE_PPG` (Mods folder)**:
+2. **PPG 1.27, or PPG 1.28 with [`deSwitcher`](https://github.com/V01daZ/deSwitcher/releases) / [`RE_PPG`](https://github.com/AlibardaWasTaken/RE_PPG/releases) (Mods folder)**:
    Download `Ballast_2.6_ModsFolder.zip`, extract the `Mods` folder into your game root folder (`Mods/Ballast`), overwrite if updating, and enable Ballast in the Mods menu.
    - **`deSwitcher`:** works out of the box with no warnings.
    - **`RE_PPG`:** if prompted by the sandbox, click `Trust` / `Trust and run`.
