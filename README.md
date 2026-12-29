@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="cover_2_6.png" alt="Ballast 2.6" width="300" />
+<img src="cover_2_6.png" alt="Ballast 2.6" width="300" />
 </p>
 
 # Ballast 2.6
@@ -26,7 +26,7 @@ Boosts FPS and reduces lag and stutters with adaptive multithreaded Physics2D, n
 
 Tested in PPG 1.28 (`buildid 27681857`, `1920×1080 Exclusive Fullscreen`, `VSync = OFF`, Ryzen 7 7435HS + RTX 4060, 100% real-time speed):
 
-**On-screen Before / After (screenshots in `Screenshots/`):**
+**On-screen Before / After (screenshots in [`Screenshots/`](Screenshots/)):**
 - **60 living humans** (63 iterations): `30 -> 73 FPS` (`2.4×`, `33.0 -> 13.8 ms`)
 - **70 dead corpses** (63 iterations, `966/980` frozen): `7 -> 111 FPS` (`15.9×`, `149.3 -> 9.0 ms`)
 
@@ -34,18 +34,17 @@ Tested in PPG 1.28 (`buildid 27681857`, `1920×1080 Exclusive Fullscreen`, `VSyn
 - **Action combat** (Fancy Effects + Decals ON, 63 iterations): `+32–45%` FPS over 2.5 with higher solver iterations
 - **Large Shopping Mall** (1,087 bodies, 701 wires, 63 iterations): `+21%` FPS over 2.5
 - **Soviet Panel House** (1,030 bodies, `AmbientTemperatureTransfer = ON`, 63 iterations): `+20–30%` FPS over 2.5
-- **ModsFolder (`deSwitcher`)**: loads with no scanner warnings; also works under `RE_PPG` and `PPG 1.27`
 
 ## Install
 
 PPG 1.28 removed the built-in C# mod compiler, so download **ONE** archive from [Releases](https://github.com/koda70/Ballast-PPG/releases/latest) for your setup (do not install both editions at the same time; game root = the folder containing `People Playground.exe`):
 
-1. **PPG 1.28 + BepInEx 5 or RE_PPG** (recommended, full Harmony optimizations; requires [BepInEx 5 x64](https://github.com/BepInEx/BepInEx/releases) or [RE_PPG](https://github.com/AlibardaWasTaken/RE_PPG/releases)):
-   Download `Ballast_2.6_BepInEx5.zip`, extract the `BepInEx` folder into your game root folder, and overwrite if updating (`Ballast.BepInEx.dll` goes into `BepInEx/plugins`). It loads automatically and will not appear in the Mods menu. Load any map and press `F8` to verify.
+1. **PPG 1.28 + [BepInEx 5 x64](https://github.com/BepInEx/BepInEx/releases) or [RE_PPG](https://github.com/AlibardaWasTaken/RE_PPG/releases)** (recommended, full Harmony optimizations):
+Download `Ballast_2.6_BepInEx5.zip`, extract the `BepInEx` folder into your game root folder, and overwrite if updating (`Ballast.BepInEx.dll` goes into `BepInEx/plugins`). It loads automatically and will not appear in the Mods menu. Load any map and press `F8` to verify.
 2. **PPG 1.27, or PPG 1.28 with [`deSwitcher`](https://github.com/V01daZ/deSwitcher/releases) / [`RE_PPG`](https://github.com/AlibardaWasTaken/RE_PPG/releases) (Mods folder)**:
-   Download `Ballast_2.6_ModsFolder.zip`, extract the `Mods` folder into your game root folder (`Mods/Ballast`), overwrite if updating, and enable Ballast in the Mods menu.
-   - **`deSwitcher`:** works out of the box with no warnings.
-   - **`RE_PPG`:** if prompted by the sandbox, click `Trust` / `Trust and run`.
+Download `Ballast_2.6_ModsFolder.zip`, extract the `Mods` folder into your game root folder (`Mods/Ballast`), overwrite if updating, and enable Ballast in the Mods menu.
+- **`deSwitcher`:** works out of the box with no warnings.
+- **`RE_PPG`:** if prompted by the sandbox, click `Trust` / `Trust and run`.
 
 ## Controls
 
