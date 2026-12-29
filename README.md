@@ -34,7 +34,7 @@ Tested in PPG 1.28 (`buildid 27681857`, `1920×1080 Exclusive Fullscreen`, `VSyn
 - **Action combat** (Fancy Effects + Decals ON, 63 iterations): `+32–45%` FPS over 2.5 with higher solver iterations
 - **Large Shopping Mall** (1,087 bodies, 701 wires, 63 iterations): `+21%` FPS over 2.5
 - **Soviet Panel House** (1,030 bodies, `AmbientTemperatureTransfer = ON`, 63 iterations): `+20–30%` FPS over 2.5
-- **ModsFolder (`deSwitcher 3.5.5`)**: passes as **`Clean`** (0 scanner findings); tested live alongside `BepInEx 5.4.23.6` and `RE_PPG v0.2.68`
+- **ModsFolder (`deSwitcher`)**: loads with no scanner warnings; also works under `RE_PPG` and `PPG 1.27`
 
 ## Install
 
@@ -44,8 +44,8 @@ PPG 1.28 removed the built-in C# mod compiler, so download **ONE** archive from 
    Download `Ballast_2.6_BepInEx5.zip`, extract the `BepInEx` folder into your game root folder, and overwrite if updating (`Ballast.BepInEx.dll` goes into `BepInEx/plugins`). It loads automatically and will not appear in the Mods menu. Load any map and press `F8` to verify.
 2. **PPG 1.27, or PPG 1.28 with `deSwitcher` / `RE_PPG` (Mods folder)**:
    Download `Ballast_2.6_ModsFolder.zip`, extract the `Mods` folder into your game root folder (`Mods/Ballast`), overwrite if updating, and enable Ballast in the Mods menu.
-   - **`deSwitcher` (`3.5.5`):** passes as **`Clean`** out of the box with no warnings.
-   - **`RE_PPG` (`v0.2.68`):** if prompted by the sandbox, click `Trust` / `Trust and run` (it only flags reading game settings via `UserPreferenceManager.Current`, `Application.runInBackground`, and `TriggerEditorBehaviour.IsBeingEdited`).
+   - **`deSwitcher`:** works out of the box with no warnings.
+   - **`RE_PPG`:** if prompted by the sandbox, click `Trust` / `Trust and run`.
 
 ## Controls
 
